@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Blood Gorged" width="280"></p>
+
 # Blood Gorged
 
 **Status:** 📜 PROPOSED — named and mapped in [the Grimoire](https://github.com/blood-grimoire/grimoire/blob/main/GRIMOIRE.md), not yet cast.
